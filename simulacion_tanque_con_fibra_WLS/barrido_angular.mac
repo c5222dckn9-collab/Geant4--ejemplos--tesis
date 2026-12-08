@@ -1,0 +1,22 @@
+/run/initialize
+
+/tesis/gun/theta 0 deg
+/run/beamOn 100
+
+/tesis/gun/theta 15 deg
+/run/beamOn 100
+
+/tesis/gun/theta 30 deg
+/run/beamOn 100
+
+/tesis/gun/theta 45 deg
+/run/beamOn 100
+
+/tesis/gun/theta 60 deg
+/run/beamOn 100
+
+/tesis/gun/theta 75 deg
+/run/beamOn 100
+
+/tesis/gun/theta 90 deg
+/run/beamOn 100
